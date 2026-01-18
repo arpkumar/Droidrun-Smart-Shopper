@@ -1,0 +1,11 @@
+smart_shopper/
+│
+├── requirements.txt       # Dependencies
+├── main.py                # Entry point (Run this file)
+│
+└── app/                   # Application Source Code
+    ├── __init__.py        # Makes 'app' a package
+    ├── config.py          # Droidrun configuration settings
+    ├── tracker.py         # Logic for tracking prices (The Memory)
+    ├── utils.py           # Helper functions (Budget parsing, Gemini)
+    └── tools.py           # Tool definitions for the AI Agent

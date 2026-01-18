@@ -1,0 +1,3 @@
+droidrun
+requests
+uiautomator2
